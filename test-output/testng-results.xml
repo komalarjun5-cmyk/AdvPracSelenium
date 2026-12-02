@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Report Configuration]]>
+    </line>
+    <line>
+      <![CDATA[launching browser]]>
+    </line>
+    <line>
+      <![CDATA[login]]>
+    </line>
+    <line>
+      <![CDATA[========TestcaseExecution started========]]>
+    </line>
+    <line>
+      <![CDATA[tc]]>
+    </line>
+    <line>
+      <![CDATA[===========TestcaseExecution Success========]]>
+    </line>
+    <line>
+      <![CDATA[logout]]>
+    </line>
+    <line>
+      <![CDATA[login]]>
+    </line>
+    <line>
+      <![CDATA[========toaddprodTestExecution started========]]>
+    </line>
+    <line>
+      <![CDATA[===========toaddprodTestExecution Success========]]>
+    </line>
+    <line>
+      <![CDATA[logout]]>
+    </line>
+    <line>
+      <![CDATA[closing browser]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-11-29T15:42:44 AFT" name="Default suite" finished-at="2026-11-29T15:43:04 AFT" duration-ms="19208">
+    <groups>
+      <group name="regression">
+        <method signature="BaseClass1.Testcase()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" name="Testcase" class="BaseClass.BaseClass1"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="BaseClass1.Testcase()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" name="Testcase" class="BaseClass.BaseClass1"/>
+        <method signature="AddProdToCartTest.toaddprodTest()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" name="toaddprodTest" class="TestCase.AddProdToCartTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-11-29T15:42:44 AFT" name="Default test" finished-at="2026-11-29T15:43:04 AFT" duration-ms="19208">
+      <class name="TestCase.AddProdToCartTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:42:45 AFT" name="beforeClass" finished-at="2026-11-29T15:42:53 AFT" duration-ms="8834" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[launching browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:42:53 AFT" name="beforeMethod" finished-at="2026-11-29T15:42:56 AFT" duration-ms="2662" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[login]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Testcase()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:42:56 AFT" name="Testcase" finished-at="2026-11-29T15:42:56 AFT" duration-ms="18" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[========TestcaseExecution started========]]>
+            </line>
+            <line>
+              <![CDATA[tc]]>
+            </line>
+            <line>
+              <![CDATA[===========TestcaseExecution Success========]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Testcase -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:42:56 AFT" name="afterMethod" finished-at="2026-11-29T15:42:57 AFT" duration-ms="981" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:42:57 AFT" name="beforeMethod" finished-at="2026-11-29T15:42:58 AFT" duration-ms="1263" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[login]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="toaddprodTest()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:42:58 AFT" name="toaddprodTest" finished-at="2026-11-29T15:43:02 AFT" duration-ms="3667" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[========toaddprodTestExecution started========]]>
+            </line>
+            <line>
+              <![CDATA[===========toaddprodTestExecution Success========]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- toaddprodTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:43:02 AFT" name="afterMethod" finished-at="2026-11-29T15:43:02 AFT" duration-ms="350" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[logout]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:TestCase.AddProdToCartTest@31190526]" started-at="2026-11-29T15:43:02 AFT" name="afterClass" finished-at="2026-11-29T15:43:04 AFT" duration-ms="1268" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[closing browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- TestCase.AddProdToCartTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
